@@ -43,3 +43,13 @@ wink; (4) specific, unexpected excuse about naming/searching/refactoring/tidines
 ## Pick
 
 Candidate #1 goes into `main.ts` as the entry line.
+
+## Revision
+
+After the first test run, one genuine revision: "total became a subtotal" was
+replaced with "temp became permanent". A subtotal is still a total, so that
+example was muddy; `temp` turning permanent is the stale-name case every
+programmer recognizes on first read, which sharpens criterion 2 without
+changing the punchline. Final line (132 chars):
+
+"I renamed every variable to data2: user became an admin, temp became permanent, and data2 is the only name here that has never lied."

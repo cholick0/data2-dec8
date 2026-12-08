@@ -9,7 +9,7 @@ import { writeFileSync, readFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  "I renamed every variable to data2: user became an admin, total became a subtotal, and data2 is the only name here that has never lied.";
+  "I renamed every variable to data2: user became an admin, temp became permanent, and data2 is the only name here that has never lied.";
 
 // In-program gate validation: UTF-8 text, 1-200 characters, not only whitespace.
 function validateGate(text: string): void {
